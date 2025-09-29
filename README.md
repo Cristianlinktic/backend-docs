@@ -33,17 +33,6 @@ simula un flujo real de carga y consulta de documentos personales en la nube, ut
 4. Ejecutar pruebas unitarias:
     pytest -q
 
-
-## Estructura del proyecto
-├── backend
-│   └── lambdas
-│       ├── lambda_function.py   # Código principal de la función Lambda
-│       └── utils.py             # Funciones auxiliares (clientes AWS, nombres de tabla/bucket)
-├── tests
-│   └── test_lambda.py           # Pruebas unitarias con pytest y moto
-├── requirements.txt             # Dependencias del proyecto
-├── README.md                    # Este archivo
-
 ## Pruebas 
 
 La prueba cuenta con 3 unitarias:
